@@ -1,6 +1,6 @@
 ## Prompts:
 
-### Overview / Exploration
+### Overview
 1. Read the README and code. Explain how the app works and which files relate to each of the 6 reported problems. Don't change any files yet. 1."Leads that come in late at night are missing from the next
 morning's summary."
 2 "The Leads today counter sometimes drops back to zero on the
