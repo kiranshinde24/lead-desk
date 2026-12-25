@@ -29,7 +29,7 @@ count by the IST day, in any server time zone. don't change app code and  stop a
 
 ### Problem 4: Sales manager can see Accounts team leads
 8. A sales manager can see Accounts team leads. Check server/lib/access.js and the lead routes in app.js, explain the cause with line numbers, then write a failing test for listing, viewing and adding notes to another team's lead. A blocked note must not be saved, and admin and member access should stay as intended. Don't change app code or commit. Show the test result and stop.
-9. Fix it with the secure change for listing, viewing and adding notes. don't touch other problems or commit. run all tests, show the diff and explain it in simple words.
+9. Fix it with the secure change for listing,viewing and adding notes. don't touch other problems or commit. run all tests, show the diff and explain it in simple words.
 
 ### Problem 5: Empty notes after migration
 10. Notes on every lead show empty after the latest database migration find the cause, then write a failing test that creates notes before migration 3, runs the migrations and expects the old notes to still be readable also check whether seed.js creates notes that would appear empty don't edit migrations 1 to 3, don't change code yet, and don't commit. show the test result and stop
