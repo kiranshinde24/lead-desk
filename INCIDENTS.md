@@ -27,3 +27,9 @@ Note: this fix was committed together with problem 3 (commit 8424a50).
 **Cause:** Managers had admin access. Viewing and adding notes did not check access.
 **Fix:** Limited managers to their team and applied the access rule to list, view and add note.
 **Test:** test/access.test.js
+
+## 5. Notes empty after migration
+**How I found it:** A test created notes before migration 003, and their text came back empty.
+**Cause:** Migration 003 used IS NOT NULL instead of IS NULL, so it copied nothing. seed.js also did not fill content.
+**Fix:** Added migration 004 to copy the old text and updated seed.js.
+**Test:** test/notes-migration.test.js
